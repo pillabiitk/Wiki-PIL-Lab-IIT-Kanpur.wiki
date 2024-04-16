@@ -2,7 +2,7 @@ Welcome to the Wiki-PIL-Lab-IIT-Kanpur wiki!
 ## Pages and Imp Links
 * [PIL Lab PPT](https://docs.google.com/presentation/d/1j8b4y7F2xIVXA2i9AiULEKy6GnjVmJci/edit?usp=sharing&ouid=102804160697541601129&rtpof=true&sd=true)
 
-* [Lab Meeting PPT's](https://drive.google.com/drive/folders/1ohOo9ExsCUDokZ71OMcldbC0Y3ZAcLEG?usp=sharing Weekly)
+* [Weekly Lab Meeting PPT's](https://drive.google.com/drive/folders/1ohOo9ExsCUDokZ71OMcldbC0Y3ZAcLEG?usp=sharing)
 
 * [PIL Lab Google Group](https://groups.google.com/g/pilaces408)
 
