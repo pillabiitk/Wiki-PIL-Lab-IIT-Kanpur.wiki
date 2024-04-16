@@ -10,7 +10,7 @@ Welcome to the Wiki-PIL-Lab-IIT-Kanpur wiki!
 
 * [YouTube](https://www.youtube.com/channel/UCm7YbplNAnFR2nY5UImXCWg)
 
-* [Lab Resources and Solved Issues](http://172.26.189.69/index.php/Nitish)
+* [Lab Resources and Solved Issues](google.com)
 
 * [How to connect to remote server using SSH](https://www.digitalocean.com/community/tutorials/how-to-use-visual-studio-code-for-remote-development-via-the-remote-ssh-plugin)
 
