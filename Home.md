@@ -21,4 +21,4 @@ Welcome to the Wiki-PIL-Lab-IIT-Kanpur wiki!
 * [Paper Published by PIL](https://drive.google.com/drive/folders/1Np1q_vIPsjnj-wHcXEX96nspBXcRLLD3?usp=sharing)
 
 ## Recordings
-* IndoML'23 @ IIT Bombay : Two Members (Nitish and Bebina) from PIL Lab attened the symposium: [Day1](https://drive.google.com/file/d/19MILKSeRXQVCBLAWQP_6-nuAjFyj4ozS/view?usp=sharing) [Day2](https://drive.google.com/file/d/1hMmxZ7SVsRjGysEGrTA3L-tZ5qQ63ePv/view?usp=drive_link)
+* [IndoML'23](https://indoml.in/) @ IIT Bombay : Two Members (Nitish and Bebina) from PIL Lab attened the symposium: [Day1](https://drive.google.com/file/d/19MILKSeRXQVCBLAWQP_6-nuAjFyj4ozS/view?usp=sharing) [Day2](https://drive.google.com/file/d/1hMmxZ7SVsRjGysEGrTA3L-tZ5qQ63ePv/view?usp=drive_link)
