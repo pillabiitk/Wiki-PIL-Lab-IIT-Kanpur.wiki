@@ -3,7 +3,7 @@
 * [Solving Curser fixed issue](https://askubuntu.com/questions/1251005/ubuntu-20-04-boots-to-black-screen-with-flashing-cursor)
 * [Using Onedrive on Ubutntu](https://www.youtube.com/watch?v=I_WiI0PMAEI)
 
-### Conda Environment and Pytorch
+### Conda Environment, Pytorch and Tensorflow
 * [Conda env creation](https://stackoverflow.com/questions/48174935/conda-creating-a-virtual-environment)
 * [Conda env removal](https://stackoverflow.com/questions/49127834/removing-conda-environment)
 * [Pytorch Installation](https://pytorch.org/get-started/locally/)
